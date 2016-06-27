@@ -1,3 +1,14 @@
+## [Football](https://github.com/ben519/MLPB/tree/master/Projects/Football/Data)
+
+#### Description
+A fictitious dataset of football games between the New Orleans Saints and various opponents.
+
+#### Problems
+- [PredictWinner](https://github.com/ben519/MLPB/tree/master/Projects/Football/PredictWinner)
+
+
+***
+
 ## [Iris](https://github.com/ben519/MLPB/tree/master/Projects/Iris/Data)
 
 #### Description
@@ -13,7 +24,7 @@ This famous (Fisher's or Anderson's) iris data set gives the measurements in cen
 ## [JobTitles](https://github.com/ben519/MLPB/tree/master/Projects/JobTitles)
 
 #### Description
-A ficticious dataset of job titles and a categorical classification of those titles.
+A fictitious dataset of job titles and a categorical classification of those titles.
 
 #### Problems
 - [PredictJobCategory](https://github.com/ben519/MLPB/tree/master/Projects/JobTitles/PredictJobCategory)
