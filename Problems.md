@@ -1,43 +1,48 @@
-## [PredictIncome](https://github.com/ben519/MLPB/tree/master/Projects/AverageIncome/PredictIncome)
-
-#### Description
-Predict the average income of a person given his city, region, and country.
-
 #### Tags
-[supervised-learning] [average_income-dataset] [regression] [xgboost] [gradient_boosting] [multi-level-data] [hierarchical-data] [one-hot-encoding]
-
+[binary-classification] [classification] [gradient_boosting] [hierarchical-data] [multi-class-classification] [multi-level-data] [naive-bayes] [NLP] [one-hot-encoding] [python] [R] [random-forest] [regression] [sparse-data] [supervised-learning] [text-classification] [xgboost]
 
 ***
 
-
-## [PredictJobCategory](https://github.com/ben519/MLPB/tree/master/Projects/JobTitles/PredictJobCategory)
-
-#### Description
-Given a job title like "junior data analyst" categorize it as one of "finance", "sales", or "technology".
-
-#### Tags
-[supervised-learning] [jobtitles-dataset] [classification] [multi-class] [NLP] [text-classification]
-
-
-***
-
-
-## [PredictSpecies](https://github.com/ben519/MLPB/tree/master/Projects/Iris/PredictSpecies)
+## [Classify Iris Species](https://github.com/ben519/MLPB/tree/master/Problems/Classify%20Iris%20Species)
 
 #### Description
 Predict the species of an iris flower (setosa, verginica, or versicolor) given some of its properties.
 
 #### Tags
-[supervised-learning] [iris-dataset] [classification] [multi-class]
+[classification] [gradient_boosting] [multi-class-classification] [R] [supervised-learning] [xgboost]
 
 
 ***
 
 
-## [PredictWinner](https://github.com/ben519/MLPB/tree/master/Projects/Football/PredictWinner)
+## [Classify Job Titles](https://github.com/ben519/MLPB/tree/master/Problems/Classify%20Job%20Titles)
+
+#### Description
+Given a job title like "junior data analyst" categorize it as one of "finance", "sales", or "technology".
+
+#### Tags
+[classification] [multi-class-classification] [naive-bayes] [NLP] [one-hot-encoding] [python] [R] [sparse-data] [supervised-learning] [text-classification]
+
+
+***
+
+
+## [Predict Income](https://github.com/ben519/MLPB/tree/master/Problems/Predict%20Income)
+
+#### Description
+Predict the average income of a person given his city, region, and country.
+
+#### Tags
+[gradient_boosting] [hierarchical-data] [multi-level-data] [one-hot-encoding] [R] [regression] [sparse-data] [supervised-learning] [xgboost]
+
+
+***
+
+
+## [Predict NFL Game Winner](https://github.com/ben519/MLPB/tree/master/Problems/Predict%20NFL%20Game%20Winner)
 
 #### Description
 Predict wether the New Orleans Saints will win a football game against their opponent using fictitious data on historical Saints games.
 
 #### Tags
-[supervised-learning] [football-dataset] [classification] [random-forest]
+[binary-classification] [classification] [multi-class-classification] [python] [R] [random-forest] [supervised-learning]
