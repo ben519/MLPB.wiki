@@ -45,4 +45,4 @@ Predict the average income of a person given his city, region, and country.
 Predict wether the New Orleans Saints will win a football game against their opponent using fictitious data on historical Saints games.
 
 #### Tags
-[binary-classification] [classification] [multi-class-classification] [python] [R] [random-forest] [supervised-learning]
+[binary-classification] [classification] [python] [R] [random-forest] [supervised-learning]
