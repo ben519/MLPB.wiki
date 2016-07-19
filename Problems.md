@@ -1,5 +1,5 @@
 #### Tags
-[binary-classification] [classification] [gradient_boosting] [hierarchical-data] [multi-class-classification] [multi-level-data] [naive-bayes] [NLP] [one-hot-encoding] [python] [R] [random-forest] [regression] [sparse-data] [supervised-learning] [text-classification] [xgboost]
+[binary-classification] [classification] [gradient_boosting] [hierarchical-data] [multi-class-classification] [multi-level-data] [naive-bayes] [NLP] [one-hot-encoding] [python] [R] [random-forest] [rank-target] [regression] [sparse-data] [supervised-learning] [text-classification] [xgboost]
 
 ***
 
@@ -46,3 +46,15 @@ Predict wether the New Orleans Saints will win a football game against their opp
 
 #### Tags
 [binary-classification] [classification] [python] [R] [random-forest] [supervised-learning]
+
+
+***
+
+
+## [Rank Sales Leads](https://github.com/ben519/MLPB/tree/master/Problems/Rank%20Sales%20Leads)
+
+#### Description
+Given a set of sales leads (i.e. prospective customers), rank which ones will most likely convert to a sale.
+
+#### Tags
+[binary-classification] [classification] [gradient_boosting] [one-hot-encoding] [python] [R] [random-forest] [rank-target] [regression] [sparse-data] [supervised-learning] [xgboost]
