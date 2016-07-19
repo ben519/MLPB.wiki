@@ -57,4 +57,4 @@ Predict wether the New Orleans Saints will win a football game against their opp
 Given a set of sales leads (i.e. prospective customers), rank which ones will most likely convert to a sale.
 
 #### Tags
-[binary-classification] [classification] [gradient_boosting] [one-hot-encoding] [python] [R] [random-forest] [rank-target] [regression] [sparse-data] [supervised-learning] [xgboost]
+[binary-classification] [classification] [gradient_boosting] [logistic-regression] [one-hot-encoding] [python] [R] [random-forest] [rank-target]  [sparse-data] [supervised-learning] [xgboost]
