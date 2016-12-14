@@ -1,5 +1,16 @@
 #### Tags
-[binary-classification] [classification] [gradient_boosting] [hierarchical-data] [multi-class-classification] [multi-level-data] [naive-bayes] [NLP] [one-hot-encoding] [python] [R] [random-forest] [rank-target] [regression] [sparse-data] [supervised-learning] [text-classification] [xgboost]
+[binary-classification] [classification] [ensembling] [gradient_boosting] [hierarchical-data] [k-nearest-neighbors] [logistic-regression] [multi-class-classification] [multi-level-data] [naive-bayes] [NLP] [one-hot-encoding] [python] [R] [random-forest] [rank-target] [regression] [sparse-data] [stacking] [supervised-learning] [support-vector-machine] [text-classification] [xgboost]
+
+***
+
+## [Classify Dart Throwers](https://github.com/ben519/MLPB/tree/master/Problems/Classify%20Dart%20Throwers)
+
+#### Description
+Four people throw darts at a dart board. Use the location of labelled darts to predict who threw the unlabelled ones.
+
+#### Tags
+[classification] [ensembling] [k-nearest-neighbors] [logistic-regression] [multi-class-classification] [R] [stacking] [supervised-learning] [support-vector-machine]
+
 
 ***
 
